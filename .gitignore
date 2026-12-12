@@ -1,0 +1,32 @@
+﻿# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Confidential source records, generated donor outputs, and client exports
+**/data/
+**/datasets/
+**/outputs/
+**/output/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+*.zip
+
+# Temporary and editor files
+*.tmp
+*.log
+*.bak
+~$*
